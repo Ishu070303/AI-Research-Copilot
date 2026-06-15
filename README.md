@@ -10,8 +10,8 @@ Built with React + FastAPI + LangGraph.
 
 | | URL |
 |---|---|
-| Frontend | <!-- deployed frontend URL --> |
-| Backend API | <!-- deployed backend URL --> |
+| Frontend | (https://ai-research-copilot-silk.vercel.app/)[https://ai-research-copilot-silk.vercel.app/]|
+| Backend API | (https://ai-research-copilot-kglb.onrender.com)[https://ai-research-copilot-kglb.onrender.com] |
 
 ---
 
